@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env.local
+.env.*.local
+.claude/
+ban-thu/
+thiet-ke/
+trang-web/
